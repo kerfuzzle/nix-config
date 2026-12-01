@@ -138,7 +138,7 @@ in
 
     batteryControl = {
       enable = true;
-      chargeLimit = 80;
+      chargeLimit = 100;
     };
   };
 
