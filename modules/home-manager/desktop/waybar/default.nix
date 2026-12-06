@@ -164,7 +164,11 @@ in
             };
             format-icons = icons.mkFormatDenary numMonitors workspacesPerMonitor;
           };
-        "niri/workspaces".hide-empty = true;
+        "niri/workspaces" = {
+          format = "{icon}";
+          format-icons = icons.formatKanji;
+          hide-empty = true;
+        };
 
         "hyprland/window".rewrite = windowRewrite;
         "niri/window".rewrite = windowRewrite;

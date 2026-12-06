@@ -24,6 +24,10 @@ rec {
         patches = (old.patches or [ ]) ++ (lib.singleton ./zoxide-fix.patch);
       });
     });
+
+    waybar = prev.waybar.overrideAttrs (old: {
+      patches = (old.patches or [ ]) ++ (lib.singleton ./waybar-fix.patch);
+    });
   };
 
   stable-packages = final: _prev: {
