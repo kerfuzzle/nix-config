@@ -19,9 +19,9 @@
       enable = true;
     };
 
-    hyprsunset = {
+    wlsunset = {
       enable = true;
-      sunsetTime = "21:00";
+      sunsetTime = "22:00";
       sunriseTime = "6:00";
     };
 
