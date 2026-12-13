@@ -9,8 +9,8 @@
     focus-ring.off = { };
     gaps = 5;
     struts = {
-      left = 4;
-      right = 4;
+      left = 10;
+      right = 10;
       top = 4;
       bottom = 4;
     };
