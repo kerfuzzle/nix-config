@@ -15,7 +15,7 @@
     };
 
     batteryNotifier = {
-      hibernateThreshold = 7;
+      hibernateThreshold = 15;
       enable = true;
     };
 
