@@ -14,6 +14,8 @@
       qdirstat
       # Torrent client
       qbittorrent
+      # Tor Browser
+      tor-browser
     ]
     ++ (lib.optional hostConfig.printing.scanners.enable pkgs.simple-scan);
 }
