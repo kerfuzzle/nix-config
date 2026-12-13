@@ -7,6 +7,10 @@
   programs.firefox = {
     enable = true;
     configPath = ".mozilla/firefox";
+    languagePacks = [
+      "ja"
+      "en-GB"
+    ];
 
     profiles."${config.home.username}" = {
       userChrome = builtins.readFile ./FoxOne-chrome.css;
@@ -20,6 +24,18 @@
         "browser.toolbars.bookmarks.visibility" = "never";
         # Enable autoscrolling
         "general.autoScroll" = true;
+
+        # Locale/languages
+        "intl.accept_languages" = lib.join ", " [
+          "ja"
+          "en-gb"
+          "en"
+        ];
+
+        "intl.locale.requested" = lib.join ", " [
+          "ja"
+          "en-GB"
+        ];
       };
 
       search = {
