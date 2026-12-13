@@ -182,9 +182,13 @@ in
 
         clock = {
           interval = 15;
-          format = "{:%R %d/%m/%y}";
-          format-alt = "{:%T %a %b %d}";
-          tooltip-format = "<tt><small>{calendar}</small></tt>";
+          # format = "{:%R %y/%m/%d}";
+          # format-alt = "{:%T %a %b %d}";
+          # tooltip-format = "<tt><small>{calendar}</small></tt>";
+          format = "{:L%R %b%d日 %A}";
+          format-alt = "{:L%T %x %A}";
+          tooltip-format = "<span size='9pt' font='JetBrainsMono Nerd Font'>{calendar}</span>";
+          locale = "ja_JP.UTF-8";
           calendar = {
             mode = "year";
             mode-mon-col = 3;
@@ -193,7 +197,7 @@ in
               months = "<span color='#ffead3'><b>{}</b></span>";
               days = "<span color='#ecc6d9'><b>{}</b></span>";
               weeks = "<span color='#7fbbb3'><b>W{}</b></span>";
-              weekdays = "<span color='#83C092'><b>{}</b></span>";
+              weekdays = "<span color='#83C092' size='10.8pt'><b>{}</b></span>";
               today = "<span color='#e67e80'><b><u>{}</u></b></span>";
             };
           };

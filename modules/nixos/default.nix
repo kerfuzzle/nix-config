@@ -51,8 +51,11 @@
   # Set default time zone
   time.timeZone = "Europe/London";
 
-  # Set GB locale
-  i18n.defaultLocale = "en_GB.UTF-8";
+  # Set locales
+  i18n = {
+    defaultLocale = "en_GB.UTF-8";
+    extraLocales = lib.singleton "ja_JP.UTF-8/UTF-8";
+  };
 
   # Setup virtual console
   console = {
