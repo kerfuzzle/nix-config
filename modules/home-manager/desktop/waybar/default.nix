@@ -196,7 +196,7 @@ in
             format = {
               months = "<span color='#ffead3'><b>{}</b></span>";
               days = "<span color='#ecc6d9'><b>{}</b></span>";
-              weeks = "<span color='#7fbbb3'><b>W{}</b></span>";
+              weeks = "<span color='#7fbbb3'><b>{}週</b></span>";
               weekdays = "<span color='#83C092' size='10.8pt'><b>{}</b></span>";
               today = "<span color='#e67e80'><b><u>{}</u></b></span>";
             };
