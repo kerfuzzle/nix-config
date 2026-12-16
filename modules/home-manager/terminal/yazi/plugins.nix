@@ -17,7 +17,7 @@
         smart-enter
         smart-paste
         wl-clipboard
-        restore
+        omni-trash
         ouch
         mediainfo
         git

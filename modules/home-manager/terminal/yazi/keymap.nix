@@ -57,16 +57,8 @@ in
           "d"
           "r"
         ];
-        run = "plugin restore";
-        desc = "Restore last deleted files/folders";
-      }
-      {
-        on = [
-          "d"
-          "R"
-        ];
-        run = "shell --block -- clear && trash-restore ~";
-        desc = "Restore deleted file (Interactive)";
+        run = "plugin omni-trash";
+        desc = "Manage trash";
       }
       {
         on = [
